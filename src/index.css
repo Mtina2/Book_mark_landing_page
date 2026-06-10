@@ -1,3 +1,21 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 :root {
   
   --blue-600: hsl(231, 69%, 60%);
@@ -11,7 +29,10 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 40px 0;
+  padding: 20px ;
+}
+.hamburger-btn{
+  display: block;
 }
 
 .logo-img {
@@ -19,22 +40,18 @@
   z-index: 20;
 }
 
-/* Desktop Links System */
 .desktop-menu {
-  display: flex;
-  list-style: none;
-  gap: 32px;
-  align-items: center;
+  display: none;
+  
 }
 
 .nav-link {
   text-decoration: none;
   color: var(--blue-950);
-  text-transform: uppercase;
   font-size: 13px;
   letter-spacing: 1px;
   font-weight: 500;
-  transition: color 0.2s ease;
+  
 }
 
 
@@ -46,6 +63,7 @@
   font-size: 13px;
   letter-spacing: 1px;
   padding: 10px 30px;
+  text-decoration: none;
 }
 
 
@@ -63,8 +81,9 @@
   z-index: 10;
   display: flex;
   flex-direction: column;
-  alignItems: center;
+  align-items: center;
   padding-top: 100px;
+
 }
 
 .mobile-links {
@@ -106,7 +125,7 @@
   flex-direction: column-reverse; /* Stacks image on TOP of text on mobile screens */
   align-items: center;
   gap: 48px;
-  padding: 48px 32px;
+  padding: 60px;
   margin-top: 20px;
 }
 
@@ -135,26 +154,41 @@
 .hero-actions {
   display: flex;
   justify-content: center;
-  gap: 16px;
+  gap: 20px;
+  
+}
+.btn-blue{
   background-color: #5267df;
-  ;
+
 }
 
-.btn-gray {
-  background-color: var(--grey-50);
-  color: var(--blue-950);
-}
-
-.btn-gray:hover {
-  background-color: white;
-  outline: 2px solid var(--blue-950);
-}
 
 /* Right Illustration Area */
 .hero-image-box {
-  position: relative;
+  position: absolute;
+  top: 10%;
   width: 100%;
+  height: 20rem;
   max-width: 500px;
+  background-color: #5267df;
+  border-top-left-radius: 30%;
+  border-bottom-left-radius: 30%;
+  right: -20%;
+  
+
+
+} 
+
+@media (max-width: 550px) {
+  .hero-image-box{
+height: 10rem;
+    
+  }
+}
+
+.mainHero{
+  position: relative;
+  
 }
 
 .hero-img {
@@ -164,7 +198,7 @@
   z-index: 2;
 }
 
-/* Desktop Styles (Screen widths wider than 992px) */
+/* Desktop Styles (Screen widths wider to 992px) */
 @media (min-width: 992px) {
   .hero {
     flex-direction: row; /* Puts text on left, image on right */
@@ -233,9 +267,7 @@
   transition: color 0.3s ease;
 }
 
-.tab-btn:hover {
-  color: var(--red-400);
-}
+
 
 /* Active Highlight Line below active tab link */
 .tab-btn.active {
@@ -297,7 +329,13 @@
     flex-direction: row;
     border-top: none;
   }
+  .desktop-menu {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+  align-items: center;
   
+}
   .tab-btn {
     flex: 1;
   }
@@ -489,45 +527,64 @@
   outline: 2px solid var(--red-400);
 }
 
-/* Bottom Footer Bar */
+
 .footer-bar {
   background-color: var(--blue-950);
-  padding: 40px 32px;
+display: flex;
+flex-direction: column;
+gap: 2rem;
+align-items: center;  
+justify-content: center;
+
 }
+
 
 .footer-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 32px;
-}
 
-.footer-links {
+margin-top: 2rem;
+} 
+
+ 
+
+.footer-bar .logo{
   display: flex;
-  flex-direction: column;
-  list-style: none;
-  gap: 24px;
+  gap: 2rem;
   text-align: center;
 }
 
-.footer-link {
-  text-decoration: none;
-  color: var(--grey-50);
-  text-transform: uppercase;
+
+
+.footer-links {
   font-size: 13px;
-  letter-spacing: 1px;
-  transition: color 0.2s ease;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+  text-decoration: none;
+  color:white;
 }
 
-.footer-link:hover {
-  color: var(--red-400);
+
+.footer-links li a{
+  color: white;
+  display: flex;
+  flex-direction: column;
+  line-height: 2.0;
+  
 }
+
+
+
+
 
 /* Desktop Media Queries */
 @media (min-width: 768px) {
   .newsletter-section h2 {
     font-size: 36px;
+    
   }
+  .hamburger-btn{
+  display: none;
+}
 
   .newsletter-form {
     flex-direction: row;
@@ -539,16 +596,7 @@
     white-space: nowrap;
   }
 
-  .footer-container {
-    flex-direction: row;
-    justify-content: space-between;
-  }
 
-  .footer-links {
-    flex-direction: row;
-    gap: 48px;
-    margin-left: 48px;
-  }
 }
 /* Download Section Container */
 .download {
@@ -659,4 +707,11 @@
   .download-cards {
     padding-bottom: 80px;
   }
+}
+
+
+.logo{
+  display: flex;
+  
+
 }

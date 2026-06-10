@@ -77,7 +77,7 @@ function FAQItem({ question, answer }) {
         </svg>
       </button>
 
-      {/* Short-circuit evaluation layout: Only displays markup panel block if state flag is true */}
+      
       {isOpen && (
         <div className="accordion-content">
           <p>{answer}</p>

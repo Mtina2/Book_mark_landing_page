@@ -5,10 +5,10 @@ import DownloadExtension from './Components/DownloadExtension';
 import FAQ from './Components/FAQ';
 import Footer from './Components/Footer';
 
-export default function ATpp() {
+export default function App() {
   return (
      
-    <main>
+    <main className='mainApp'>
        <Navbar />
       <Hero />
       <Features />

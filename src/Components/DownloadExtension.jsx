@@ -5,7 +5,7 @@ export default function DownloadExtension() {
     <section className="download" id="download">
       <div className="download-container">
         <h2>Download the extension</h2>
-        <p>We’ve got more browsers in the pipeline. Please do let us know if you’ve got a favorite you’d like us to prioritize.</p>
+        <p>We've got more browsers in the pipeline. Please do let us know if you've got a favorite you'd like us to prioritize.</p>
         
         <div className="download-cards">
           {/* Chrome Card */}

@@ -66,7 +66,7 @@ export default function Features() {
         <div className="tab-text-box">
           <h3>{FEATURES_DATA[activeTab].title}</h3>
           <p>{FEATURES_DATA[activeTab].desc}</p>
-          <a href="#" className="btn btn-blue">More Info</a>
+          <button type ="button" className="btn btn-blue">More Info</button>
         </div>
       </div>
 

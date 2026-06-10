@@ -13,19 +13,19 @@ export default function Hero() {
         </p>
         <div className="hero-actions">
             
-          <a href="#" className="btn btn-blue">Get it on Chrome</a>
-          <a href="#" className="btn btn-gray">Get it on Firefox</a>
+          <button type="button" className="btn btn-blue">Get it on Chrome</button>
+          <button type="button"className="btn btn-gray">Get it on Firefox</button>
         </div>
       </div>
 
-      
-      <div className="hero-image-box">
-        <img 
+      <div className="mainHero"> <img 
           src="/images/illustration-hero.svg" 
           alt="Illustration of Bookmark Manager dashboard interface" 
           className="hero-img" 
-        />
-      </div>
+        /> <div className="hero-image-box">
+        
+      </div> </div>
+      
 
     </section>
   );

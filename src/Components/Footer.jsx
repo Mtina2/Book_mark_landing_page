@@ -18,7 +18,6 @@ export default function Footer() {
       setEmail('');
     }
   };
-
   return (
     <footer>
       {/* Upper Section: Newsletter Form Component */}
@@ -45,23 +44,25 @@ export default function Footer() {
         </form>
       </section>
 
-      {/* Lower Section: Navigation Links & Brand Meta Marks */}
       <div className="footer-bar">
         <div className="container footer-container">
+        
+             <img src="/images/logo-bookmark-footer.svg"alt="Bookmark Logo" /> 
+            
+          </div> 
           
-          <div style={{ display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
-            {/* White variant SVG icon path matching design guidelines */}
-            <img src="/images/logo-bookmark-white.svg" alt="Bookmark Logo" />
-          </div>
 
           <ul className="footer-links">
             <li><a href="#features" className="footer-link">Features</a></li>
             <li><a href="#pricing" className="footer-link">Pricing</a></li>
             <li><a href="#contact" className="footer-link">Contact</a></li>
           </ul>
-
+          <div className='logo'>
+              <img src='public/images/icon-facebook.svg'></img>
+              <img src ="public/images/icon-twitter.svg"></img>
+       </div>
         </div>
-      </div>
+      
     </footer>
   );
 }
